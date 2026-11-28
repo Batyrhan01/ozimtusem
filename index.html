@@ -75,6 +75,12 @@
 .head-row { align-items: baseline; row-gap: 12px; margin-bottom: 48px; }
 .head-row h2 { margin: 0; }
 .head-row p { margin: 0; max-width: 36em; }
+/* подвал без блока записи: плотнее */
+footer.closing { min-height: 0 !important; padding: 72px 0 40px !important; }
+footer.closing > .wrap { grid-template-rows: auto !important; row-gap: 0 !important; min-height: 0 !important; height: auto !important; }
+footer.closing .closing__links { grid-template-rows: auto auto !important; row-gap: 40px !important; height: auto !important; align-self: start; }
+footer.closing .footer__legal { height: auto !important; align-items: center; flex-wrap: wrap; row-gap: 8px; }
+@media (max-width: 639px) { footer.closing { padding: 56px 0 96px !important; } footer.closing .closing__links { row-gap: 32px !important; } }
 /* сертификат */
 .cert { position: relative; aspect-ratio: 16 / 10; background: #2b3a55; color: #f2efe9; border-radius: 14px; padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
 .cert::before { content: ""; position: absolute; right: -40px; top: -40px; width: 220px; height: 220px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23f2efe9' stroke-opacity='.22' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M40 40c0-12 10-16 16-10s0 14-8 10M40 40c0-12-10-16-16-10s0 14 8 10M40 40c0 12 10 16 16 10s0-14-8-10M40 40c0 12-10 16-16 10s0-14 8-10'/%3E%3C/g%3E%3C/svg%3E"); background-size: 110px 110px; }
