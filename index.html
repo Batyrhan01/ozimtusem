@@ -65,9 +65,6 @@
 .remote__hud { margin: 0; font-size: 16px; font-variant-numeric: tabular-nums; color: var(--muted); }
 .screen__hud { position: absolute; left: 12px; right: 12px; top: 10px; display: flex; justify-content: space-between; font: 500 13px/1 var(--font-text); font-variant-numeric: tabular-nums; letter-spacing: .04em; color: #15171b; background: none; z-index: 2; }
 .screen__hud span { background: rgba(245,242,236,.86); padding: 6px 8px; border-radius: 4px; }
-.screen__flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 3; }
-.screen__flash.is-fire { animation: oz-flash .5s ease-out; }
-@keyframes oz-flash { 0% { opacity: .95; } 100% { opacity: 0; } }
 .remote { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .remote__btn { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 22px 0 10px; border: 0; border-radius: 999px; background: #15171b; color: #f2efe9; font: 600 16px/1 var(--font-text); cursor: pointer; transition: transform .15s ease, background .2s; }
 .remote__btn:hover { transform: translateY(-2px); background: #2b3a55; }
@@ -77,7 +74,7 @@
 .remote__strip { display: flex; gap: 6px; }
 .remote__strip i { width: 36px; height: 24px; border-radius: 3px; display: block; border: 1px solid rgba(21,23,27,.2); }
 .pult__facts { margin-top: 24px; }
-@media (prefers-reduced-motion: reduce) { .bd { transition: none; } .screen__flash.is-fire { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bd { transition: none; } }
 
 /* сертификат */
 .cert { position: relative; aspect-ratio: 16 / 10; background: #2b3a55; color: #f2efe9; border-radius: 14px; padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
@@ -198,7 +195,6 @@
             <div class="bd bd--white is-on" data-bd="Белый зал"></div>
             <div class="bd bd--red" data-bd="Красный бархат"></div>
             <div class="bd bd--orn" data-bd="Орнамент"></div>
-            <div class="screen__flash" id="pult-flash"></div>
           </div>
         </div>
         <div class="remote">
@@ -398,10 +394,8 @@
   var btn = document.getElementById('pult-btn'); if (!btn) return;
   var bds = [].slice.call(document.querySelectorAll('.bd')), n = 0, i = 0;
   var num = document.getElementById('pult-n'), name = document.getElementById('pult-bd');
-  var flash = document.getElementById('pult-flash');
   btn.addEventListener('click', function () {
     n++; num.textContent = n;
-    flash.classList.remove('is-fire'); void flash.offsetWidth; flash.classList.add('is-fire');
     if (n % 3 === 0) {
       bds[i].classList.remove('is-on'); i = (i + 1) % bds.length; bds[i].classList.add('is-on');
       name.textContent = bds[i].getAttribute('data-bd');
