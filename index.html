@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ozimtusem: фотостудия автопортрета на Кенесары в Астане</title>
+<meta name="description" content="Фотосессия без фотографа: вы, пульт и экран, на котором сразу виден кадр. Сеанс 40 минут или час, фото в тот же день. Улица Кенесары, каждый день с 10:00 до 22:00 по записи.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ozimtusem: фотостудия автопортрета на Кенесары">
+<meta property="og:description" content="Снимаете себя сами пультом, кадр сразу на экране. Сеанс 40 минут или час, запись в WhatsApp.">
+<meta property="og:image" content="https://batyrhan01.github.io/ozimtusem/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://batyrhan01.github.io/ozimtusem/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efebe4">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #efebe4; --p-surface: #e3ddd2; --p-ink: #15171b; --p-muted: #4b4f57;
+  --p-accent: #2b3a55; --p-accent-ink: #f5f2ec; --p-action: #2b3a55; --p-action-ink: #f5f2ec;
+  --p-inv-bg: #15171b; --p-inv-surface: #20232a; --p-inv-ink: #f2efe9; --p-inv-muted: #a3a7af;
+  --p-inv-accent: #f2efe9; --p-inv-accent-ink: #15171b; --p-inv-action: #f2efe9; --p-inv-action-ink: #15171b;
+  --font-display: "Exo 2", system-ui, sans-serif;
+  --font-text: "Exo 2", system-ui, sans-serif;
+  --display-weight: 600;
+  --display-tracking: -0.02em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+.oz { display: inline-flex; flex-direction: column; gap: 3px; line-height: 1; white-space: nowrap; color: inherit; text-decoration: none; }
+.oz__name { font: 700 19px/1 var(--font-display); letter-spacing: .06em; color: #2b3a55; }
+.oz__sub { font: 400 10.5px/1 var(--font-text); letter-spacing: .04em; color: var(--muted); }
+.revs { margin-top: 20px; display: grid; gap: 16px; }
+.revs blockquote { margin: 0; }
+.revs blockquote p { font-size: 16px; line-height: 24px; }
+.revs footer { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: 16px; line-height: 24px; }
+
+/* пульт и экран */
+.pult__stage { display: grid; gap: 20px; }
+.screen { position: relative; aspect-ratio: 3 / 2; background: #15171b; padding: 14px; border-radius: 14px; }
+.screen__view { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 4px; }
+.bd { position: absolute; inset: 0; opacity: 0; transition: opacity .35s ease; }
+.bd.is-on { opacity: 1; }
+.bd--white { background: radial-gradient(120% 90% at 50% 60%, #fbfbfa 0%, #e6e7e8 55%, #c9cbce 100%); }
+.bd--white::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 34%; background: linear-gradient(#e9eaeb, #f6f6f5); }
+.bd--red { background:
+  linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0) 30%, rgba(0,0,0,.45)),
+  repeating-linear-gradient(90deg, #5c0710 0 6%, #8e1220 9%, #6d0a15 13%, #9b1624 17%, #5c0710 22%); }
+.bd--orn { background-color: #f1ede6; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%2315171b' stroke-width='7' stroke-linecap='round'%3E%3Cpath d='M40 40c0-12 10-16 16-10s0 14-8 10M40 40c0-12-10-16-16-10s0 14 8 10M40 40c0 12 10 16 16 10s0-14-8-10M40 40c0 12-10 16-16 10s0-14 8-10'/%3E%3Cpath d='M0 0l14 14M80 0L66 14M0 80l14-14M80 80L66 66'/%3E%3C/g%3E%3C/svg%3E"); background-size: 80px 80px; }
+.remote__hud { margin: 0; font-size: 16px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.screen__hud { position: absolute; left: 12px; right: 12px; top: 10px; display: flex; justify-content: space-between; font: 500 13px/1 var(--font-text); font-variant-numeric: tabular-nums; letter-spacing: .04em; color: #15171b; background: none; z-index: 2; }
+.screen__hud span { background: rgba(245,242,236,.86); padding: 6px 8px; border-radius: 4px; }
+.screen__flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 3; }
+.screen__flash.is-fire { animation: oz-flash .5s ease-out; }
+@keyframes oz-flash { 0% { opacity: .95; } 100% { opacity: 0; } }
+.remote { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.remote__btn { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 22px 0 10px; border: 0; border-radius: 999px; background: #15171b; color: #f2efe9; font: 600 16px/1 var(--font-text); cursor: pointer; transition: transform .15s ease, background .2s; }
+.remote__btn:hover { transform: translateY(-2px); background: #2b3a55; }
+.remote__btn:active { transform: scale(.97); }
+.remote__btn:focus-visible { outline: 3px solid #2b3a55; outline-offset: 3px; }
+.remote__dot { width: 38px; height: 38px; border-radius: 50%; background: #c8202f; box-shadow: inset 0 -3px 0 rgba(0,0,0,.3), 0 0 0 4px #2a2d34; }
+.remote__strip { display: flex; gap: 6px; }
+.remote__strip i { width: 36px; height: 24px; border-radius: 3px; display: block; border: 1px solid rgba(21,23,27,.2); }
+.pult__facts { margin-top: 24px; }
+@media (prefers-reduced-motion: reduce) { .bd { transition: none; } .screen__flash.is-fire { animation: none; } }
+
+/* сертификат */
+.cert { position: relative; aspect-ratio: 16 / 10; background: #2b3a55; color: #f2efe9; border-radius: 14px; padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.cert::before { content: ""; position: absolute; right: -40px; top: -40px; width: 220px; height: 220px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23f2efe9' stroke-opacity='.22' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M40 40c0-12 10-16 16-10s0 14-8 10M40 40c0-12-10-16-16-10s0 14 8 10M40 40c0 12 10 16 16 10s0-14-8-10M40 40c0 12-10 16-16 10s0-14 8-10'/%3E%3C/g%3E%3C/svg%3E"); background-size: 110px 110px; }
+.cert__name { font: 700 clamp(22px, 2.6vw, 32px)/1 var(--font-display); letter-spacing: .06em; }
+.cert__what { font: 500 clamp(18px, 1.8vw, 24px)/1.25 var(--font-display); max-width: 18ch; }
+.cert__foot { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #c9ced8; }
+.steps { margin-top: 24px; padding: 0; }
+.kinds-list { margin-top: 18px; font-size: 16px; line-height: 26px; }
+
+.book__form { background: var(--p-surface); padding: 24px 32px; margin-top: 20px; }
+.book__form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.book__form .field { margin-bottom: 10px; }
+.book__form input, .book__form select { width: 100%; background: #fff; }
+@media (max-width: 639px) { #visit .pl-photo { --pl-r: .6 !important; } }
+@media (max-width: 639px) { .book__form { padding: 24px; } .book__form .two { grid-template-columns: 1fr; gap: 0; } }
+</style>
+</head>
+<body>
+<!-- kind: place · palette: brand (камень фасада #efebe4, тёмно-синий букв вывески #2b3a55, чёрная табличка #15171b) · type: Exo 2
+     nav-cards · footer-columns · buttons block · mark: надпись OZIMTUSEM как на вывеске
+     moment: word-highlight (#slova); свой приём: пульт и экран (#seans) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo oz" href="#top" aria-label="Ozimtusem, фотостудия автопортрета, наверх"><span class="oz__name">OZIMTUSEM</span></a>
+    <nav class="nav__links" aria-label="Разделы">
+      <div class="nav__item"><a class="nav__link" href="#seans">Сеанс</a></div>
+      <div class="nav__item"><a class="nav__link" href="#format">Форматы</a></div>
+      <div class="nav__item"><a class="nav__link" href="#zapis">Запись</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Как найти</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#zapis">Записаться на сеанс</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="img/zal.webp" width="1440" height="720" alt="Белый зал Ozimtusem: светлые стены и две лампы под потолком" style="--ly-pos: 50% 40%" fetchpriority="high" data-source="client" data-subject="зал студии">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Фотостудия автопортрета на Кенесары</h1>
+        <p class="hero__lead">Без фотографа: вы, пульт и экран, на котором сразу виден кадр. Каждый день с 10:00 до 22:00 по записи.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#zapis">Записаться на сеанс</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" style="--hm: 2" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="visit-h">Как найти студию</h2></div>
+      <div class="grid grid--top" style="margin-top:24px">
+        <div class="visit visit--card span-6">
+          <div class="visit__head"><p class="t-label muted">Кенесары, район Сарыарка</p><p class="t-small" data-open-now></p></div>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Улица Кенесары, 8, цокольный этаж</address>
+              <p><a class="link" href="tel:+77066002208">+7 706 600-22-08</a></p>
+              <a class="link" href="https://2gis.kz/astana/firm/70000001104954987" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Asia/Almaty"><dt>Пн–Вс</dt><dd>10:00–22:00</dd><dt>Запись</dt><dd>заранее</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Ориентир</span><span>Вывеска OZIMTUSEM на фасаде, рядом школа-лицей №56</span></li>
+            <li><span>Оплата</span><span>Наличными, переводом или по QR</span></li>
+            <li><span>2ГИС</span><span>5 из 5, 141 оценка</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo span-6 start-7 vhod" style="--pl-r: 1.15"><img src="img/vhod.webp" width="721" height="1280" alt="Фасад на Кенесары, 8: вывеска OZIMTUSEM над окнами, у входа табличка «фотостудия» со стрелкой" loading="lazy" style="object-position: 50% 0" data-source="client" data-subject="вход"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="seans" aria-labelledby="seans-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="seans-h">Как проходит сеанс</h2>
+          <p>Пульт спускает камеру и вспышку, снимок сразу на большом экране. Видно, что вышло, и можно поменять позу до следующего кадра.</p>
+        </div>
+        <ol class="rows steps">
+          <li><span class="rows__name">Встреча<small>администратор показывает, как работают пульт и экран</small></span><span class="rows__value">01</span></li>
+          <li><span class="rows__name">Переодевалка и гримёрка<small>переодевалка на двоих, большое зеркало, салфетки, мицеллярная вода</small></span><span class="rows__value">02</span></li>
+          <li><span class="rows__name">Зал, фоны и реквизит<small>дневной свет, красный бархат, очки, хлопушка, видеокамера, своя музыка</small></span><span class="rows__value">03</span></li>
+          <li><span class="rows__name">Фото в WhatsApp<small>все кадры в тот же день, по отзывам от 5 минут до часа</small></span><span class="rows__value">04</span></li>
+        </ol>
+      </div>
+      <div class="span-6 start-7 pult__stage">
+        <div class="screen">
+          <div class="screen__view">
+            <div class="bd bd--white is-on" data-bd="Белый зал"></div>
+            <div class="bd bd--red" data-bd="Красный бархат"></div>
+            <div class="bd bd--orn" data-bd="Орнамент"></div>
+            <div class="screen__flash" id="pult-flash"></div>
+          </div>
+        </div>
+        <div class="remote">
+          <button class="remote__btn" type="button" id="pult-btn"><span class="remote__dot" aria-hidden="true"></span>Нажать на пульт</button>
+          <p class="remote__hud" aria-live="polite"><span id="pult-bd">Белый зал</span>, кадр <b id="pult-n">0</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="slova" data-moment="word-highlight" aria-label="О студии">
+    <div class="wrap">
+      <p class="t-label">Из шапки Ozimtusem в Instagram</p>
+      <p class="mo-wh__text">Почувствуй лёгкость в кадре. Без фотографа, только ты, <strong>пульт</strong> и настоящие эмоции. Смех, свобода и моменты, к которым хочется вернуться.</p>
+    </div>
+  </section>
+
+  <section class="section" id="format" aria-labelledby="format-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="format-h">Сеанс на 40 минут или на час</h2>
+          <p>Цену на вашу дату администратор пришлёт в WhatsApp вместе со свободным временем.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Базовый сеанс<small>зал, пульт, экран, гримёрка и реквизит</small></span><span class="rows__value">40 минут</span></li>
+          <li><span class="rows__name">Длинный сеанс<small>то же, больше времени на образы</small></span><span class="rows__value">1 час</span></li>
+          <!-- Прайс из 2ГИС (обновлён 12.10.2025) и сторис «ПРАЙС» (58 недель): 40 минут 20 000 ₸, час 25 000 ₸.
+               В зале до 5 человек, за каждого следующего 1 500 ₸. Поставить после подтверждения студии. -->
+        </ul>
+        <p class="kinds-list">Приходят по одному и парами, семьями, с подругами, классом на выпускной и коллективом на праздник. Снимают love story, фото для соцсетей и личного бренда, фото в ожидании малыша.</p>
+      </div>
+      <div class="span-6 start-7 stack-4">
+        <div class="cert" role="img" aria-label="Подарочный сертификат Ozimtusem на сеанс автопортрета">
+          <span class="cert__name">OZIMTUSEM</span>
+          <span class="cert__what">Сертификат на сеанс автопортрета</span>
+          <span class="cert__foot"><span>Кенесары, 8</span><span>40 минут или час</span></span>
+        </div>
+        <h3 class="t-card">Сертификат в подарок</h3>
+        <p>Человек сам выберет дату и придёт с кем захочет. Оформляют через WhatsApp.</p>
+        <p><a class="link" href="https://wa.me/77066002208?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20%D0%BD%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.%20%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%2040%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82%20%2F%20%D1%87%D0%B0%D1%81." target="_blank" rel="noopener">Заказать сертификат</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="zapis" style="--hm: 2" aria-labelledby="zapis-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="zapis-h">Запись на сеанс в WhatsApp</h2>
+          <p>Заполните поля, откроется WhatsApp студии с готовым сообщением. Время подтверждает администратор.</p>
+        </div>
+        <form class="book__form" id="wa-form" action="https://wa.me/77066002208" method="get" target="_blank">
+          <div class="two">
+            <div class="field"><label for="f-date">Дата</label><input id="f-date" name="d" type="text" autocomplete="off" placeholder="например, 6 декабря"></div>
+            <div class="field"><label for="f-time">Время</label><input id="f-time" name="t" type="text" autocomplete="off" placeholder="например, 18:00"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="f-len">Формат</label><select id="f-len" name="l"><option>40 минут</option><option>1 час</option><option>Сертификат в подарок</option></select></div>
+            <div class="field"><label for="f-people">Сколько человек</label><input id="f-people" name="p" type="text" inputmode="numeric" autocomplete="off"></div>
+          </div>
+          <div class="field"><label for="f-what">Повод</label><input id="f-what" name="w" type="text" autocomplete="off" placeholder="день рождения, пара, семья, выпускной"></div>
+          <input type="hidden" name="text" value="Здравствуйте! Хочу записаться на автопортрет в Ozimtusem.">
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Отправить в WhatsApp</button></div>
+        </form>
+      </div>
+      <div class="span-6 start-7" id="otzyvy">
+        <figure class="pl-photo" style="--pl-r: 2.4"><img src="img/barhat.webp" width="1440" height="540" alt="Тёмно-красный бархатный занавес в зале" loading="lazy" data-source="client" data-subject="фон"></figure>
+        <h3 class="t-card" style="margin-top:20px">Отзывы в 2ГИС: 5 из 5, 141 оценка</h3>
+        <div class="revs">
+          <blockquote><p>Снимали сами: в руке пульт, рядом зеркало, кадр сразу на экране, позу можно поправить.</p><footer>Aidana A, 05.04.2026, пересказ</footer></blockquote>
+          <blockquote><p>Пришли семьёй из шести человек на час, сделали 676 кадров, все прислали через 30 минут.</p><footer>Alua Lime, 28.04.2026, пересказ</footer></blockquote>
+          <blockquote><p>Подойдёт тем, кто стесняется камеры: никто не мешает и не смотрит.</p><footer>Тансулу Жарылкасын, 16.08.2026, пересказ</footer></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head"><h2 id="close-h">Ozimtusem, Кенесары, 8</h2><p class="t-lead">Каждый день с 10:00 до 22:00 по записи.</p></div>
+      <a class="btn btn--primary btn--xl" href="#zapis">Записаться на сеанс</a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <p class="footer__lede">Улица Кенесары, 8, цокольный этаж, район Сарыарка, Астана.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Студия</h3><ul><li><a href="#seans">Сеанс</a></li><li><a href="#slova">О студии</a></li><li><a href="#format">Форматы</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Гостям</h3><ul><li><a href="#zapis">Запись</a></li><li><a href="#visit">Как найти</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Связь</h3><ul><li><a href="tel:+77066002208">Позвонить</a></li><li><a href="https://wa.me/77066002208?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%D1%83%20%D0%B2%20Ozimtusem." target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Соцсети</h3><ul><li><a href="https://www.instagram.com/ozimtusem/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://2gis.kz/astana/firm/70000001104954987" target="_blank" rel="noopener">2ГИС</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Ozimtusem</span>
+        <span class="credits">Фото: карточка студии в 2ГИС</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--secondary" href="tel:+77066002208">Позвонить</a>
+  <a class="btn btn--primary" href="#zapis">Записаться</a>
+</nav>
+<script>
+(function () {
+  var btn = document.getElementById('pult-btn'); if (!btn) return;
+  var bds = [].slice.call(document.querySelectorAll('.bd')), n = 0, i = 0;
+  var num = document.getElementById('pult-n'), name = document.getElementById('pult-bd');
+  var flash = document.getElementById('pult-flash');
+  btn.addEventListener('click', function () {
+    n++; num.textContent = n;
+    flash.classList.remove('is-fire'); void flash.offsetWidth; flash.classList.add('is-fire');
+    if (n % 3 === 0) {
+      bds[i].classList.remove('is-on'); i = (i + 1) % bds.length; bds[i].classList.add('is-on');
+      name.textContent = bds[i].getAttribute('data-bd');
+    }
+  });
+})();
+document.getElementById('wa-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = this, v = function (n) { return (f.elements[n].value || '').trim(); };
+  var lines = ['Здравствуйте! Хочу записаться на автопортрет в Ozimtusem.'];
+  if (v('d')) lines.push('Дата: ' + v('d'));
+  if (v('t')) lines.push('Время: ' + v('t'));
+  lines.push('Формат: ' + v('l'));
+  if (v('p')) lines.push('Человек: ' + v('p'));
+  if (v('w')) lines.push('Повод: ' + v('w'));
+  window.open('https://wa.me/77066002208?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+});
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
